@@ -67,3 +67,9 @@ Docker-образ backend:
 При первом запуске приложение использует http://localhost:8080.
 
 Адрес можно изменить в разделе «Подключение». Указанный URL сохраняется в localStorage браузера.
+
+## Демо
+
+Приложение опубликовано на GitHub Pages:
+
+https://ko4garm.github.io/CW_DEVOPS_FRONTEND/
